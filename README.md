@@ -1,7 +1,4 @@
-# Limits of Pre-Treatment Breast MRI Radiomics for Predicting pCR: Multi-Center Audit
-
-Official analysis code accompanying the manuscript:  
-**"Limits of Pre-Treatment Breast MRI Radiomics for Predicting pCR: Multi-Center Audit"** (*submitted to Insights into Imaging*).
+# MAMA-MIA-Radiomics
 
 ## Repository Overview
 
